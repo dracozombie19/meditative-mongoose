@@ -9,7 +9,7 @@ Biblical poets return to the same handful of images again and again — tonight 
 
 3. **Read Joel 2:1-3.** What does the text say this coming army looks like, and what does it say the land looks like before and after it passes through (vv. 2-3)? Why might picturing a crisis as the undoing of Eden hit differently than a plain description of an approaching army?
 
-4. **Read Hosea 2:18-19.** What two things does God promise in these verses, and what words does he use to describe his relationship with his people (vv. 18-19)? Why do you think safety from danger and marital faithfulness are pictured together here as one single vision of peace (shalom)?
+4. **Read Hosea 2:18-19.** What two things does God promise in these verses, and what words does he use to describe his relationship with his people (vv. 18-19)? Why do you think safety from danger and marital faithfulness are pictured together here as one single vision of peace?
 
 5. **Read Psalm 92:11-15.** What does the psalm say the righteous will still be doing, even in old age (vv. 13-14)? What does picturing spiritual health as something slow-growing and deeply rooted, rather than instant, suggest about how you think about your own growth?
 
